@@ -59,7 +59,12 @@ public windowResize (event: any): void
 ```
 8. Go to the **program-definitions.var.ts** file in *src\app\programs\program-definitions.var.ts*. You will see an Array of objects. Each object is a program definition.
 9. Import your Program's component in the file
-10. At the bottom of the Array, append a new Object with a structure outlined below:
+10. At the bottom of the Array, append a new ProgramDefinition object. [Structure outlined in section below.](#program-definitions)
+11. Your program is now ready to be to used on your portfolio
+
+
+# <a name="program-definitions">Program Definition Object</a>
+Program Definition objects can be found in [The program-definitions.var.ts](https://github.com/Navbryce/WindowsPortfolio/blob/master/src/app/programs/program-definitions.var.ts). This Program Definition section outlines the structure for a **custom program** not a **link program** definition (which is much simpler).
 
 |Key   | Type   | Description   | Required   |  
 |---|---|---|---|
@@ -72,6 +77,7 @@ public windowResize (event: any): void
 | unique | boolean   | Can the user have multiple 'instances' of the program running at the same time? False if wanted. True if not. | Yes |  
 | alwaysUsePreferred | boolean   | If the user always wishes to use a predefined preferred size when a program is run. Normal behavior: if a program is run again after it is closed, it will take the size of the previously closed program | No |  
 | preferred | Object   | Two keys. Defines a preferred size that a program will take when it's first run. Otherwise, when a program is run, it will be 500x500. See table below for more information on the preferred object  | No UNLESS always usePreferred is true. |  
+| openFiles | Array of strings   | Each string is a file type that the program can open. See [creating file-based program]() for more information| No |  
 
 **Pin Object:**  
 *Found the under the pin key in a program definition*
@@ -81,5 +87,53 @@ public windowResize (event: any): void
 | desktop | boolean   | Should the program have a shortcut on the desktop | Yes   | 
 | taskbar | boolean   | Should the program be pinned to the taskbar | Yes   | 
 
+**Preferred Object:**  
+*Found the under the preferred key in a program definition*
+ 
+|Key   | Type   | Description   | Required   |
+|---|---|---|---|
+| width | int   | The preferred width of the program | Yes   | 
+| height | int   | The preferred height of the program | Yes   |
+
+**Examples:**  
+*Example program definitions*  
+```
+  {
+    component: InfoBoxComponent,
+    id: 'info-box',
+    icon: './assets/programs/info-box/info.png',
+    name: 'Info Box',
+    openOnStart: false,
+    pin: {
+      desktop: false,
+      taskbar: false
+    },
+    unique: false,
+    alwaysUsePreferred: true,
+    preferred: {
+      width: 400,
+      height: 150
+    }
+  }
+```
+
+**Another example:**
+```
+  {
+    component: BrowserComponent,
+    id: 'browser',
+    icon: './assets/programs/browser/browser.png',
+    name: 'Browser',
+    openOnStart: false,
+    pin: {
+      desktop: true,
+      taskbar: true
+    },
+    unique: false,
+    openFiles: [
+      'pdf'
+    ]
+  }
+```
 
 
