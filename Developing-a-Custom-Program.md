@@ -8,7 +8,7 @@ A **link program** links to an external website like Linkedin or Github. It's no
 ``` 
   {
     id: '{{STRING: id unique relative to the other program definitions}}',  
-    icon: '{{STRING: path relative to src to icon image}}',  
+    icon: '{{STRING: path relative to src to icon image. Can be any size}}',  
     name: '{{STRING: the name of the program/link, doe snot need to be unique}}',  
     openOnStart: {{BOOLEAN: that states whether the program should open on start}},  
     pin: {  
@@ -59,25 +59,27 @@ public windowResize (event: any): void
 ```
 8. Go to the **program-definitions.var.ts** file in *src\app\programs\program-definitions.var.ts*. You will see an Array of objects. Each object is a program definition.
 9. Import your Program's component in the file
-10. At the bottom of the Array, append a new Object with the structure below (replace the {{ }}} with settings):
-``` 
-  {
-    id: '{{STRING: id unique relative to the other program definitions}}',  
-    icon: '{{STRING: path relative to src to icon image}}',  
-    name: '{{STRING: the name of the program/link, doe snot need to be unique}}',  
-    openOnStart: {{BOOLEAN: that states whether the program should open on start}},  
-    pin: {  
-      desktop: {{BOOLEAN: that states whether a shortcut for it should exist on the desktop}},  
-      taskbar: {{BOOLEAN: that states whether a shortcut for it should be pinned onto the taskbar}}  
-    },  
-    unique: false,
-    alwaysUsePreferred: true,
-    preferred: {
-      width: 400,
-      height: 150
-    },
-    openFiles: [
-      'pdf'
-    ]  
-  } 
-```
+10. At the bottom of the Array, append a new Object with a structure outlined below:
+
+|Key   | Type   | Description   | Required   |  
+|---|---|---|---|
+| component | The type of your custom component (Component class name)   | The root component of your program | Yes   | 
+| id  | string  | The UNIQUE identifier for your program. The user will never see. Mostly for debugging purposes   | Yes   | 
+| icon | string   | The path RELATIVE to the */src* directory to the icon image. Can be any size. | Yes | 
+| name | string   | The name of your program. The user will see this. | Yes | 
+| openOnStart | boolean   | Determines whether the program will be 'launched' when the portfolio first loads. | Yes | 
+| pin | Object   | Two keys. Determines whether the program should be pinned to the desktop, taskbar, or both. See table below for more info on this object | Yes |  
+| unique | boolean   | Can the user have multiple 'instances' of the program running at the same time? False if wanted. True if not. | Yes |  
+| alwaysUsePreferred | boolean   | If the user always wishes to use a predefined preferred size when a program is run. Normal behavior: if a program is run again after it is closed, it will take the size of the previously closed program | No |  
+| preferred | Object   | Two keys. Defines a preferred size that a program will take when it's first run. Otherwise, when a program is run, it will be 500x500. See table below for more information on the preferred object  | No UNLESS always usePreferred is true. |  
+
+**Pin Object:**  
+*Found the under the pin key in a program definition*
+ 
+|Key   | Type   | Description   | Required   |
+|---|---|---|---|
+| desktop | boolean   | Should the program have a shortcut on the desktop | Yes   | 
+| taskbar | boolean   | Should the program be pinned to the taskbar | Yes   | 
+
+
+
