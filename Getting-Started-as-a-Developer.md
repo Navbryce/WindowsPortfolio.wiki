@@ -11,6 +11,9 @@ By default, all PDF's are opened by the Browser program. You can define a custom
 # Setting up Development and Testing Environment
 Are you developing a custom program or modifying an existing program? [Read this page](https://github.com/Navbryce/WindowsPortfolio/wiki/Setting-up-Development-and-Testing-Environment) to learn how to develop and test these features without having to rebuild the project every time. 
 
+# Creating a Portfolio Site with Heroku
+[Read this page](https://github.com/Navbryce/WindowsPortfolio/wiki/Creating-your-Portfolio-Site-with-Heroku) if you want to use Heroku to host your portfolio site (for free). The page also covers a trick to keep your site cached and loading quickly on Heroku servers.
+
 # Need help?
 Submit a ticket in the [issue tracker](https://github.com/Navbryce/WindowsPortfolio/issues) or shoot me an e-mail at plunkett.bryce.m@gmail.com
 
