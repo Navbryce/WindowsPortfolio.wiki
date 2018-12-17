@@ -8,7 +8,8 @@ This file system is just a reflection of what can be found in *src\assets\portfo
 
 By default, all PDF's are opened by the Browser program. You can define a custom program to open any type of file. [See this page to learn more](https://github.com/Navbryce/WindowsPortfolio/wiki/Developing-a-Custom-Program).
 
-# Setting Up Development and Testing Environment
+# Setting up Development and Testing Environment
+Are you developing a custom program or modifying an existing program? [Read this page](https://github.com/Navbryce/WindowsPortfolio/wiki/Setting-up-Development-and-Testing-Environment) to learn how to develop and test these features without having to rebuild the project every time. 
 
 # Need help?
 Submit a ticket in the [issue tracker](https://github.com/Navbryce/WindowsPortfolio/issues) or shoot me an e-mail at plunkett.bryce.m@gmail.com
