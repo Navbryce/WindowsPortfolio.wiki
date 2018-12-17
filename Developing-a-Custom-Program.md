@@ -62,6 +62,10 @@ public windowResize (event: any): void
 10. At the bottom of the Array, append a new ProgramDefinition object. [Structure outlined in section below.](#program-definitions)
 11. Your program is now ready to be to used on your portfolio
 
+**Example Custom Programs:**
+* [Console](https://github.com/Navbryce/WindowsPortfolio/tree/master/src/app/programs/console)
+* [PDF Browser](https://github.com/Navbryce/WindowsPortfolio/tree/master/src/app/programs/browser)
+* [File Explorer](https://github.com/Navbryce/WindowsPortfolio/tree/master/src/app/programs/file-explorer)
 
 # <a name="program-definitions">Program Definition Object</a>
 Program Definition objects can be found in [The program-definitions.var.ts](https://github.com/Navbryce/WindowsPortfolio/blob/master/src/app/programs/program-definitions.var.ts). This Program Definition section outlines the structure for a **custom program** not a **link program** definition (which is much simpler).
