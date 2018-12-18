@@ -21,4 +21,4 @@ Because forever is used, any changes you make to the backend */backend.js* will 
 Any files added to *src\assets\portfolio-documents* will automatically be reflected in the portfolio's filesystem upon refresh of the browser viewing the site.
 
 # Running in Production
-See the (README.MD)[https://github.com/Navbryce/WindowsPortfolio] to learn how to build the project for production. You might also want to check out the guide for setting it up with (Heroku for free)[https://github.com/Navbryce/WindowsPortfolio/wiki/Creating-your-Portfolio-Site-with-Heroku]
+See the [README.MD](https://github.com/Navbryce/WindowsPortfolio) to learn how to build the project for production. You might also want to check out the guide for setting it up with [Heroku for free](https://github.com/Navbryce/WindowsPortfolio/wiki/Creating-your-Portfolio-Site-with-Heroku).
