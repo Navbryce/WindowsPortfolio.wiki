@@ -18,5 +18,3 @@ By default, all PDF's are opened by the Browser program. You can define a custom
 Submit a ticket in the [issue tracker](https://github.com/Navbryce/WindowsPortfolio/issues) or shoot me an e-mail at plunkett.bryce.m@gmail.com
 
 
-### COMING SOON
-
