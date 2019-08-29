@@ -9,6 +9,8 @@ The portfolio site has a realistic file system.
 
 This file system is just a reflection of what can be found in *src\assets\portfolio-documents*. In other words, any file and directory within that folder (at all levels within the folder) can be accessed from the portfolio site in the form of the console or file explorer# . Any time you add files or folders to *src\assets\portfolio-documents*, the project needs to be rebuilt.
 
+If a file is added to the file system, a restart of the backend may be required to be able to access the file. The file might appear in the app's file explorer, but express hasn't mounted it as as an accessible file.
+
 By default, all PDF's are opened by the Browser program. You can define a custom program to open any type of file. [See this page to learn more](https://github.com/Navbryce/WindowsPortfolio/wiki/Developing-a-Custom-Program).
 
 # Creating a Portfolio Site with Heroku
