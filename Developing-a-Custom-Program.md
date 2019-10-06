@@ -46,9 +46,11 @@ import { ProgramComponent } from '../program-component.class';
 ```
 export class {{COMPONENT NAME}} extends ProgramComponent
 ```
-5. Implement the abstract method with the following signature. This method is called whenever the browser window is resized. Guaranteed keys on the event are `width` and `height` which give the new width and height of the browser. *NOTE*: In the current version, the function is not called yet.
+5. Implement the abstract methods with the following signatures. The first method is called whenever the browser window is resized. Guaranteed keys on the event are `width` and `height` which give the new width and height of the browser. *NOTE*: In the current version, the function is not called yet. The second method is called whenever the browser window is closed.
 ```
 public windowResize (event: any): void
+
+public windowClose(): void
 ```
 6. Your program can receive arguments when an instance of it is run. [To learn how to take advantage of this feature, read this page.]()
 7. Wrap your component's template with what's below. Don't change anything.
