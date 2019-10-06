@@ -64,6 +64,9 @@ public windowClose(): void
 10. At the bottom of the Array, append a new ProgramDefinition object. [Structure outlined in section below.](#program-definitions)
 11. Your program is now ready to be to used on your portfolio
 
+
+**NOTE:** If your program implements any lifecycle hooks (such as ngOnInit), ensure it calls the super of the lifecycle hook otherwise a number of errors can occur
+
 **Example Custom Programs:**
 * [Console](https://github.com/Navbryce/WindowsPortfolio/tree/master/src/app/programs/console)
 * [PDF Browser](https://github.com/Navbryce/WindowsPortfolio/tree/master/src/app/programs/browser)
